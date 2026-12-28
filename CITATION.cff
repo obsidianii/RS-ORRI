@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Suggested citation for the governance toolkit. Attribution is optional."
+title: "Responsible Security ORRI Toolkit (RS-ORRI)"
+authors:
+  - name: "Obsidian Innovation Institute - Associação"
+version: "3.0.0"
+url: "https://github.com/obsidianii/RS-ORRI"
+license: CC0-1.0
+keywords:
+  - responsible security
+  - open science
+  - research governance
+  - stakeholder engagement
