@@ -1,4 +1,8 @@
-# Responsible Security ORRI Toolkit
+<p align="center">
+  <img src="assets/rs-orri.png" width="100" height="100" alt="RS-ORRI project logo, two open blue links">
+</p>
+
+<h1 align="center">Responsible Security ORRI Toolkit</h1>
 
 **RS-ORRI 3.0.0** helps teams decide what they can share safely, with whom and under which conditions. It applies Open and Responsible Research and Innovation (ORRI) to papers, software documentation, data, models and demonstrations.
 
